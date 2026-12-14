@@ -1,0 +1,267 @@
+.tf {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 18px 18px 24px;
+}
+
+.tf-header {
+      display: grid;
+      grid-template-columns: 36px 1fr 36px;
+      align-items: center;
+      margin-bottom: 16px;
+}
+
+.tf-header h1 {
+      margin: 0;
+      text-align: center;
+      font-family: var(--font-heading);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-black);
+}
+
+.tf-back {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background: none;
+      color: var(--color-black);
+}
+
+/* progress bars */
+.tf-steps {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 28px;
+}
+
+.tf-step {
+      flex: 1;
+      height: 3px;
+      border-radius: 2px;
+      background: var(--color-border);
+      transition: background 0.3s ease;
+}
+
+.tf-step-on {
+      background: var(--color-gold);
+}
+
+.tf-body {
+      flex: 1;
+}
+
+.tf-body-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      text-align: center;
+}
+
+.tf-label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--color-black);
+}
+
+.tf-label-spaced {
+      margin-top: 26px;
+}
+
+.tf-input {
+      width: 100%;
+      height: 54px;
+      padding: 0 16px;
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 20px;
+      letter-spacing: 2px;
+      color: var(--color-black);
+      outline: 0;
+}
+
+.tf-input:focus {
+      border-color: var(--color-gold);
+}
+
+.tf-status {
+      min-height: 80px;
+      margin-top: 18px;
+}
+
+.tf-muted {
+      margin: 0;
+      font-size: 12px;
+      color: var(--color-gray);
+}
+
+.tf-error {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: #c0392b;
+}
+
+.tf-hint {
+      margin-top: 14px;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #9a9a95;
+}
+
+/* recipient card */
+.tf-recipient {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      background: #f6f5f1;
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+}
+
+.tf-recipient-avatar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--color-black);
+      color: var(--color-white);
+      font-weight: 700;
+}
+
+.tf-recipient-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+}
+
+.tf-recipient-info strong {
+      font-size: 13px;
+      color: var(--color-black);
+}
+
+.tf-recipient-info span {
+      font-size: 11px;
+      color: var(--color-gray);
+}
+
+.tf-recipient-check {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #22a652;
+      color: var(--color-white);
+}
+
+/* amount */
+.tf-amount-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--color-border);
+}
+
+.tf-amount-wrap:focus-within {
+      border-color: var(--color-gold);
+}
+
+.tf-amount-wrap span {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--color-black);
+}
+
+.tf-amount-input {
+      flex: 1;
+      width: 100%;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      font-family: var(--font-heading);
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--color-black);
+}
+
+/* PIN */
+.tf-pin-sub {
+      margin: 0;
+      font-size: 13px;
+      color: var(--color-black);
+}
+
+.tf-pin-dots {
+      display: flex;
+      gap: 14px;
+}
+
+.tf-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid var(--color-border);
+      transition: background 0.15s ease;
+}
+
+.tf-dot-on {
+      background: var(--color-black);
+      border-color: var(--color-black);
+}
+
+.tf-keypad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 8px 0 18px;
+}
+
+.tf-key {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 52px;
+      border-radius: 12px;
+      background: #f6f5f1;
+      border: 1px solid var(--color-border);
+      font-family: inherit;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--color-black);
+}
+
+.tf-key:active {
+      background: #ebe9e1;
+}
+
+/* button */
+.tf-btn {
+      width: 100%;
+      height: 50px;
+      border-radius: 12px;
+      background: var(--color-black);
+      color: var(--color-white);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+}
+
+.tf-btn:disabled {
+      background: #d9d7cf;
+      cursor: not-allowed;
+}

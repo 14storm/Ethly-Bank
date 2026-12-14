@@ -27,6 +27,7 @@ import AppProfile from "./pages/app/Profile";
 
 import SendMoney from "./pages/app/SendMoney";
 import SendSuccess from "./pages/app/SendSuccess";
+import Transfer from "./pages/app/Transfer";
 
 function LandingPage() {
   return (
@@ -67,8 +68,8 @@ function App() {
           <Route path="profile" element={<AppProfile />} />
           <Route index element={<Dashboard />} />
           <Route path="send" element={<SendMoney />} />
+          <Route path="send/transfer" element={<Transfer />} />
           <Route path="send/success" element={<SendSuccess />} />
-          <Route path="cards" element={<AppCards />} />
         </Route>
 
         <Route path="*" element={<NotFound />} />
