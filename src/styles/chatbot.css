@@ -97,7 +97,7 @@
 }
 
 .chatbot-header {
-  background: var(--color-black);
+  /* background: var(--color-black); */
   padding: 1rem 1.25rem;
   display: flex;
   align-items: center;
@@ -109,7 +109,7 @@
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 0.95rem;
-  color: var(--color-white);
+  /* color: var(--color-white); */
 }
 
 .chatbot-header-status {
@@ -117,7 +117,7 @@
   align-items: center;
   gap: 0.35rem;
   font-size: 0.75rem;
-  color: var(--color-gray);
+  /* color: var(--color-gray); */
   margin-top: 0.2rem;
 }
 

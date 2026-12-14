@@ -3,7 +3,7 @@
   --color-white: #ffffff;
   --color-off-white: #faf9f6;
   --color-gold: #B0921B;
-  /* --color-gold:#0067F5; */
+  /* --color-gold:violet; */
   --color-gold-dark: #B0921B;
   --color-gray: #6b6b66;
   --color-border: #e8e6df;
@@ -12,4 +12,6 @@
   --font-body: 'Albert Sans', sans-serif;
 
   --container-max: 1280px;
+
+  
 }

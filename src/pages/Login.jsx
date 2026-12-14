@@ -12,16 +12,6 @@ function Login() {
 
   return (
     <section className="auth-page">
-      <div className="auth-visual">
-        <img src={heroImg} alt="Ethly Bank" className="auth-visual-img" />
-        <div className="auth-visual-overlay" />
-        <div className="auth-visual-text">
-          <span className="auth-visual-eyebrow">Ethly Bank</span>
-          <h2>Welcome back.</h2>
-          <p>Log in to send money, pay bills, and manage your account.</p>
-        </div>
-      </div>
-
       <div className="auth-form-wrap">
         <div className="auth-form-inner">
           <Link to="/" className="auth-back-link">
@@ -67,6 +57,16 @@ function Login() {
               Get started
             </Link>
           </p>
+        </div>
+      </div>
+
+      <div className="auth-visual">
+        <img src={heroImg} alt="Ethly Bank" className="auth-visual-img" />
+        <div className="auth-visual-overlay" />
+        <div className="auth-visual-text">
+          <span className="auth-visual-eyebrow">Ethly Bank</span>
+          <h2>Welcome back.</h2>
+          <p>Log in to send money, pay bills, and manage your account.</p>
         </div>
       </div>
     </section>

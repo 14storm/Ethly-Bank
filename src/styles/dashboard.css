@@ -1,0 +1,228 @@
+.dash {
+      padding: 22px 18px 24px;
+}
+
+/* HEADER */
+.dash-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 20px;
+}
+
+.dash-header h1 {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--color-black);
+}
+
+.dash-header p {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: var(--color-gray);
+}
+
+.dash-bell {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      background: none;
+      color: var(--color-gold);
+}
+
+.dash-bell-dot {
+      position: absolute;
+      top: 6px;
+      right: 7px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--color-gold);
+      border: 1.5px solid var(--color-white);
+}
+
+/* BALANCE CARD */
+.dash-balance {
+      padding: 16px 16px 14px;
+      margin-bottom: 16px;
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(17, 17, 17, 0.04);
+}
+
+.dash-balance-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--color-gray);
+}
+
+.dash-balance-top button {
+      display: flex;
+      background: none;
+      color: var(--color-black);
+}
+
+.dash-balance-amount {
+      margin: 6px 0 8px;
+      font-family: var(--font-heading);
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--color-black);
+}
+
+.dash-sparkline {
+      display: block;
+      width: 100%;
+      height: 56px;
+}
+
+.dash-balance-change {
+      margin-top: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #16a34a;
+}
+
+.dash-diamond {
+      font-size: 8px;
+      margin-right: 3px;
+}
+
+/* QUICK ACTIONS */
+.dash-actions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+}
+
+.dash-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      height: 68px;
+      border-radius: 12px;
+      background: var(--color-black);
+      color: var(--color-white);
+      font-size: 10px;
+      font-weight: 500;
+}
+
+/* RECENT TRANSACTIONS */
+.dash-recent-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+}
+
+.dash-recent-head h2 {
+      margin: 0;
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-black);
+}
+
+.dash-recent-head a {
+      font-size: 11px;
+      color: var(--color-gray);
+}
+
+.dash-tx {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 13px 0;
+      border-bottom: 1px solid #f1efe9;
+}
+
+.dash-tx:last-child {
+      border-bottom: 0;
+}
+
+.tx-avatar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover;
+}
+
+.tx-avatar-netflix {
+      background: transparent;
+      color: #e50914;
+      font-size: 22px;
+      font-weight: 900;
+}
+
+.tx-avatar-phone {
+      background: #f3f1ea;
+      color: var(--color-black);
+}
+
+.tx-avatar-person {
+      background: #e3f3e6;
+      color: #16a34a;
+}
+
+.dash-tx-info {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+}
+
+.dash-tx-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--color-black);
+}
+
+.dash-tx-sub {
+      font-size: 10px;
+      color: var(--color-gray);
+}
+
+.dash-tx-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+}
+
+.dash-tx-amount {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--color-black);
+}
+
+.dash-tx-amount.positive {
+      color: #16a34a;
+}
+
+.dash-tx-date {
+      font-size: 9.5px;
+      color: var(--color-gray);
+}
+
+.dash-see-all {
+      background: none;
+      font-family: inherit;
+      font-size: 11px;
+      color: var(--color-gray);
+}
